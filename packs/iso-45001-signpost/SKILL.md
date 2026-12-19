@@ -46,4 +46,4 @@ Annex F **clause numbers only** (no ISO text) as a Defence SMS mapping aid;
 that pack is not a substitute for the standard.
 
 ---
-*Signpost content is original JG Systems Consulting Ltd. work, MIT licensed. Trademarks and standard designations named for identification only.*
+*Signpost content is original JG Systems Consulting Ltd. work, MPL-2.0 licensed. Trademarks and standard designations named for identification only.*

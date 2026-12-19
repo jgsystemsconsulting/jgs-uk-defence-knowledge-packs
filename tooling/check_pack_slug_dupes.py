@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-# Copyright (c) 2026 JG Systems Consulting Ltd. - MIT License (see LICENSE).
-# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 JG Systems Consulting Ltd. - MPL-2.0 License (see LICENSE).
+# SPDX-License-Identifier: MPL-2.0
 """Advisory fleet checker: same-slug pack collisions across sibling repos.
 
 Backlog uk-defence-knowledge-pack-elaboration-1. Not wired into CI (the

@@ -54,7 +54,7 @@ that it has any official status.
 8. Scope
 
 This licence governs the content of this pack (SKILL.md, chapters/,
-glossary.md, cheatsheet.md, patterns.md). The repository's MIT licence
+glossary.md, cheatsheet.md, patterns.md). The repository's MPL-2.0 licence
 covers tooling and scaffolding only.
 
 9. Per-source record (summary)

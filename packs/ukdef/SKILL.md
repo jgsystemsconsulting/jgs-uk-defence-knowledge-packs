@@ -47,7 +47,7 @@ Each pack brief returns at most 10 claims of at most two sentences, each with a 
 ### Citations and Sources
 
 Cite only files read this session, in these forms: `[slug chNN]`, `[slug index]`,
-`[slug glossary|patterns|cheatsheet]`, `[slug signpost]`. Drop uncited claims. Agreeing claims merge into one statement carrying every citation. Where the packs are silent, say so; no fallback to model memory. Every answer ends with a **Sources** block listing each pack's slug, its `**Source**` line, and its licence. Content-pack licences come from the Licences table, else the label `Public Domain (US Government work)`. The jsp-815, jsp-375, jsp-816, jsp-376, jsp-912, and jsp-936 Sources lines carry each pack's `**Source**` Open Government Licence attribution statement, and licence `Open Government Licence v3.0` comes from the Licences table. Signpost lines read `MIT (signpost)`. Identification questions about ISO 45001 ("what is ISO 45001", "where is the text") route to `iso-45001-signpost` only; the answer must **never quote** the standard. Non-commercial and share-alike terms appear in full.
+`[slug glossary|patterns|cheatsheet]`, `[slug signpost]`. Drop uncited claims. Agreeing claims merge into one statement carrying every citation. Where the packs are silent, say so; no fallback to model memory. Every answer ends with a **Sources** block listing each pack's slug, its `**Source**` line, and its licence. Content-pack licences come from the Licences table, else the label `Public Domain (US Government work)`. The jsp-815, jsp-375, jsp-816, jsp-376, jsp-912, and jsp-936 Sources lines carry each pack's `**Source**` Open Government Licence attribution statement, and licence `Open Government Licence v3.0` comes from the Licences table. Signpost lines read `MPL-2.0 (signpost)`. Identification questions about ISO 45001 ("what is ISO 45001", "where is the text") route to `iso-45001-signpost` only; the answer must **never quote** the standard. Non-commercial and share-alike terms appear in full.
 
 ### Deliverable stage chains
 
@@ -144,5 +144,5 @@ noted and skipped; if none remain, fall back to route-only.
 - jsp-815, jsp-375, jsp-816, jsp-376, jsp-912, and jsp-936 are reconstructed reference notes, not MOD guidance, and have no official status. This orchestrator makes no claims about those sources beyond routing into those packs.
 
 ---
-*Orchestrator content © JG Systems Consulting Ltd. (MIT). Pack names and source titles
+*Orchestrator content © JG Systems Consulting Ltd. (MPL-2.0). Pack names and source titles
 are identified for routing only; each pack keeps its own licence.*

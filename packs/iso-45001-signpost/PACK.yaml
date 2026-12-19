@@ -2,7 +2,7 @@ slug: iso-45001-signpost
 kind: signpost
 title: "ISO 45001 Signpost (citation pointers only)"
 publisher: "JG Systems Consulting Ltd."
-license: "MIT"
+license: "MPL-2.0"
 license_tier: 2
 commercial_use: true
 notes: >
@@ -11,4 +11,4 @@ notes: >
   Source is Excluded under docs/SOURCE-VETTING.md (ISO 45001 text quoted in
   JSP 815 Annex F is third-party material outside Open Government Licence;
   paywalled ISO standard, no redistribution grant). Content is original
-  (MIT, JG Systems Consulting Ltd.). Trademarks named for identification only.
+  (MPL-2.0, JG Systems Consulting Ltd.). Trademarks named for identification only.
